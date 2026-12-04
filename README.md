@@ -1,5 +1,5 @@
 # Pattern-avoiders-detection
-Implementation of the algorithm https://arxiv.org/abs/1509.08216 for finding pattern avoiders and counting pattern occurrences in permutations.
+Implementácia algoritmu https://arxiv.org/abs/1509.08216 na hľadanie "pattern avoiders" a počítanie "pattern occurrences" v danej permutácii.
 
 ## Format vstupu:
 `C` `n` `threds` `Subor`
